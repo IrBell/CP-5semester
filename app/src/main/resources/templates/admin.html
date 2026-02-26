@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Админ-панель</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 50px auto; padding: 20px; }
+        .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
+        .logout-btn { background-color: #dc3545; color: white; padding: 8px 16px; text-decoration: none; border-radius: 4px; }
+        .logout-btn:hover { background-color: #c82333; }
+        .content { background-color: #f8f9fa; padding: 20px; border-radius: 8px; }
+    </style>
+</head>
+<body>
+<div class="header">
+    <h1>Админ-панель</h1>
+    <a href="/logout" class="logout-btn">Выйти</a>
+</div>
+
+<div class="content">
+    <h2>Добро пожаловать в админ-панель!</h2>
+    <p>Здесь вы можете управлять астрономическими объектами.</p>
+    <p><a href="/api/objects">Перейти к списку объектов</a></p>
+</div>
+</body>
+</html>
